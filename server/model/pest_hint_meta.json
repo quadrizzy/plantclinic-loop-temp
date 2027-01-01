@@ -11,12 +11,14 @@
   ],
   "temperature": 1.0599056482315063,
   "threshold": 0.8,
+  "threshold_status": "provisional, to be set with the extension officer",
   "img_size": 224,
-  "base_model": "mobilenet_v3_small (torchvision, ImageNet-1k pretrained; check licence)",
-  "public_data": "fill in: dataset names, links, licences",
+  "base_model": "mobilenet_v3_small (torchvision, ImageNet-1k pretrained; weights licence to be confirmed)",
+  "public_data": "Database of eight common tomato pest images (Huang and Chuang, Mendeley Data, DOI 10.17632/s62zm6djd2.1), CC BY 4.0",
   "near_duplicate_grouping": "perceptual hash, <= 8 bits, incl. rotations and flips",
   "seed": 42,
   "torch": "2.14.1+cu130",
   "trained": "2026-12-31",
-  "includes_local_retrain": false
+  "includes_local_retrain": false,
+  "tested_on_local_photos": false
 }

@@ -1,6 +1,6 @@
 # Sample photo for trying the model
 
-spodoptera_exigua_test.jpg: a beet armyworm (Spodoptera exigua) caterpillar.
+spodoptera exigua test image.jpeg: a beet armyworm (Spodoptera exigua) caterpillar.
 Source: Huang, M.-L. and Chuang, T. C., "A database of eight common tomato pest images",
 Mendeley Data, V1, 2020, DOI 10.17632/s62zm6djd2.1. Licence: CC BY 4.0.
 
